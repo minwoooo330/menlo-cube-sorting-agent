@@ -52,3 +52,9 @@ observe (camera + robot status + VLM sign reading)
 ## 기술 스택
 
 Python (asyncio) · VLM/LLM API (Qwen3.6-35B, MiniMax-M3) · OpenCV 색 검출 · 시뮬레이터 SDK
+
+## 파일
+
+`cube_sorting_agent.py` 한 개다. 관찰·판단·행동·검증 루프와 안전 주행 계층이
+모두 이 파일에 들어 있다. 주최측 `menlo_runner` SDK를 import 하므로 단독 실행은
+되지 않는다.
