@@ -5,6 +5,8 @@
 시뮬레이션 창고에서 로봇이 컨베이어(A)의 색상 큐브를 집어 맞는 목적지 패드(B/C/D/E)로
 분류·배달하는 챌린지. 제한시간 10분 내 **큐브 12개 배달** (타 팀 평균 2~3개).
 
+- 프로젝트 작업 기록 (Notion): [워크숍·캡스톤 진행 노트](https://wonderful-workshop-1dd.notion.site/AI-SW-36e8b7b9cfed80eb8f72fee3baca8bc1)
+
 > ⚠️ 이 코드는 워크숍 주최측(Menlo Research / Asimov Inc.)이 제공한 시뮬레이터와
 > `menlo_runner` SDK 위에서 동작하며, 스타터 스캐폴드를 기반으로 팀이 전략·구현을
 > 작성했다. 단독 실행은 불가능하고, 설계와 구현 방식을 보여주기 위한 코드다.
